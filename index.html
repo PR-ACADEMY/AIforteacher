@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI in Education Workshop | Dhanbad Public School</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts for better typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Tiro+Devanagari+Sanskrit&display=swap" rel="stylesheet">
+
+    <!-- JSS (CSS within a Style Tag for a Single File) -->
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f4f7f6;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 51, 102, 0.8), rgba(0, 31, 61, 0.8)), url('https://images.unsplash.com/photo-1543269865-cbf427effbad?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 6rem 1.5rem;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-weight: 700;
+            font-size: 3.5rem;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            font-weight: 300;
+        }
+
+        .nav-tabs .nav-link {
+            color: #003366;
+            font-weight: 600;
+            border: none;
+            border-bottom: 3px solid transparent;
+        }
+
+        .nav-tabs .nav-link.active {
+            color: #D35400;
+            border-bottom: 3px solid #D35400;
+            background-color: transparent;
+        }
+
+        .tab-content {
+            background-color: #ffffff;
+            padding: 2rem;
+            border-radius: 0 0 0.5rem 0.5rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        .card-header-custom {
+            background-color: #003366;
+            color: white;
+            font-weight: 600;
+        }
+
+        .prompt-box {
+            background-color: #e9ecef;
+            border-left: 5px solid #0056b3;
+            padding: 15px;
+            margin: 15px 0;
+            font-family: 'Courier New', Courier, monospace;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            border-radius: 5px;
+        }
+
+        .sanskrit-text {
+            font-family: 'Tiro Devanagari Sanskrit', serif;
+            font-size: 1.2rem;
+        }
+
+        .hindi-text {
+            font-family: 'Poppins', sans-serif; /* Poppins supports Devanagari */
+        }
+        
+        .polished-img {
+            border-radius: 10px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .polished-img:hover {
+            transform: scale(1.03);
+        }
+        
+        .footer {
+            background-color: #002142;
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <div class="container">
+            <h1 class="display-4">AI-Powered Teaching & Assessment Workshop</h1>
+            <p class="lead">For the Esteemed Teachers of Dhanbad Public School, Dhanbad</p>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT WITH TABS -->
+    <div class="container my-5">
+        <!-- TABS NAVIGATION -->
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="intro-tab" data-bs-toggle="tab" data-bs-target="#intro" type="button" role="tab">Welcome & Objectives</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="question-gen-tab" data-bs-toggle="tab" data-bs-target="#question-gen" type="button" role="tab">AI for Question Generation</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="subject-specific-tab" data-bs-toggle="tab" data-bs-target="#subject-specific" type="button" role="tab">Subject-Specific AI Strategies</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="advanced-ai-tab" data-bs-toggle="tab" data-bs-target="#advanced-ai" type="button" role="tab">Advanced AI Techniques</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="tools-tab" data-bs-toggle="tab" data-bs-target="#tools" type="button" role="tab">AI Tools & NPST</button>
+            </li>
+        </ul>
+
+        <!-- TABS CONTENT -->
+        <div class="tab-content" id="myTabContent">
+            
+            <!-- TAB 1: INTRODUCTION -->
+            <div class="tab-pane fade show active" id="intro" role="tabpanel">
+                <h2 class="mb-3">Welcome, Educators!</h2>
+                <p>This session is designed to empower you with the latest Artificial Intelligence tools to streamline your workflow, enhance teaching methodologies, and create high-quality, CBSE-compliant assessments with greater efficiency.</p>
+                <div class="row align-items-center">
+                    <div class="col-md-7">
+                        <h4>Our Key Objectives:</h4>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Understand AI's role in modern education.</li>
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Master AI prompts for developing diverse question types (SQP, Item Bank).</li>
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Integrate technology into teaching, aligning with NPST standards.</li>
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Learn subject-specific AI applications for English, Maths, Science, and more.</li>
+                            <li class="list-group-item"><i class="bi bi-check-circle-fill text-success me-2"></i>Automate the creation of Marking Schemes.</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-5 mt-4 mt-md-0">
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=870&q=80" alt="Teacher Training" class="img-fluid polished-img">
+                    </div>
+                </div>
+                 <hr class="my-4">
+                <h4>Alignment with CBSE & NPST</h4>
+                <p>This training directly addresses <strong>CBSE's Annexure-III</strong> focus on competency-based question development and supports your professional growth under the <strong>National Professional Standards for Teachers (NPST)</strong> by enhancing pedagogical practices through technology.</p>
+            </div>
+
+            <!-- TAB 2: QUESTION GENERATION -->
+            <div class="tab-pane fade" id="question-gen" role="tabpanel">
+                <h2 class="mb-4">Crafting Questions with AI: The Power of Prompts</h2>
+                <p>A "prompt" is simply an instruction you give to an AI. The more specific your prompt, the better the result. Here's how to generate different question types:</p>
+
+                <div class="accordion" id="questionTypesAccordion">
+                    
+                    <!-- MCQ -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMCQ">
+                                <strong>1. Multiple Choice Questions (MCQ)</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseMCQ" class="accordion-collapse collapse show" data-bs-parent="#questionTypesAccordion">
+                            <div class="accordion-body">
+                                <strong>Prompt Structure:</strong> `Generate [Number] MCQs for Class [Class] on the topic of [Topic] from [Subject]. The questions should test [Skill - e.g., understanding, application, analysis]. Ensure there are 4 options and mark the correct answer.`
+                                <div class="prompt-box">
+                                    <strong>Example Prompt (Physics):</strong><br>
+                                    Generate 5 MCQs for Class 12 on the topic of "Electrostatic Potential and Capacitance" from Physics. The questions should test the application of formulas. Ensure there are 4 options (A, B, C, D) and indicate the correct answer.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Fill in the Blanks -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFIB">
+                                <strong>2. Fill in the Blanks</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseFIB" class="accordion-collapse collapse" data-bs-parent="#questionTypesAccordion">
+                            <div class="accordion-body">
+                                <strong>Prompt Structure:</strong> `Create [Number] fill-in-the-blank questions for Class [Class] from the chapter '[Chapter Name]' in [Subject]. Provide the answers separately.`
+                                <div class="prompt-box">
+                                    <strong>Example Prompt (Chemistry):</strong><br>
+                                    Create 5 fill-in-the-blank questions for Class 10 from the chapter 'Carbon and its Compounds' in Chemistry. Provide the answers separately.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- True/False -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTF">
+                                <strong>3. True/False</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseTF" class="accordion-collapse collapse" data-bs-parent="#questionTypesAccordion">
+                            <div class="accordion-body">
+                                <strong>Prompt Structure:</strong> `Generate [Number] True/False statements for Class [Class] on the topic of [Topic] in [Subject]. The statements should be non-obvious and require careful reading. Indicate the correct answer (True/False).`
+                                <div class="prompt-box">
+                                    <strong>Example Prompt (History):</strong><br>
+                                    Generate 5 True/False statements for Class 9 on the topic of 'The French Revolution' in History. The statements should require critical thinking. Indicate the correct answer.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Assertion-Reasoning -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseAR">
+                                <strong>4. Assertion-Reasoning Questions</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseAR" class="accordion-collapse collapse" data-bs-parent="#questionTypesAccordion">
+                            <div class="accordion-body">
+                                <p>These are tricky but excellent for testing deep understanding. Be very specific with the AI.</p>
+                                <strong>Prompt Structure:</strong> `Create [Number] Assertion-Reasoning questions for Class [Class] on the topic [Topic] in [Subject]. For each question, provide an Assertion (A) and a Reason (R). The options should be:
+                                    <br>a) Both A and R are true and R is the correct explanation of A.
+                                    <br>b) Both A and R are true but R is NOT the correct explanation of A.
+                                    <br>c) A is true but R is false.
+                                    <br>d) A is false but R is true.
+                                <br>Indicate the correct option.`
+                                <div class="prompt-box">
+                                    <strong>Example Prompt (Biology):</strong><br>
+                                    Create 3 Assertion-Reasoning questions for Class 11 on 'Photosynthesis in Higher Plants'. Follow the standard A/R format and options, and provide the correct answer.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Case-Based Questions -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCBQ">
+                                <strong>5. Case-Based / Source-Based Questions</strong>
+                            </button>
+                        </h2>
+                        <div id="collapseCBQ" class="accordion-collapse collapse" data-bs-parent="#questionTypesAccordion">
+                            <div class="accordion-body">
+                                <p>Ideal for competency-based evaluation. You provide the context.</p>
+                                <strong>Prompt Structure:</strong> `Read the following passage about [Topic]. Based on this passage, generate [Number] questions (MCQs, short answer, etc.) that assess analytical and inferential skills for a Class [Class] student.
+                                <br><br>[Paste your case study/passage here]`
+                                <div class="prompt-box">
+                                    <strong>Example Prompt (Political Science):</strong><br>
+                                    Read the following passage about the powers of the Prime Minister of India. Based on this passage, generate 3 short-answer questions and 2 MCQs for a Class 11 student.
+                                    <br><br>
+                                    [Passage: "The Prime Minister is the real executive authority (de facto executive). He is the head of government and the leader of the Lok Sabha..."]
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- TAB 3: SUBJECT-SPECIFIC -->
+            <div class="tab-pane fade" id="subject-specific" role="tabpanel">
+                <h2 class="mb-4">Subject-Specific AI Strategies</h2>
+                <div class="row g-4">
+                    <!-- English -->
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-header card-header-custom">English</div>
+                            <div class="card-body">
+                                <h5 class="card-title">Grammar, Composition & Creativity</h5>
+                                <p>AI can be a fantastic assistant for the English teacher.</p>
+                                <ul>
+                                    <li><strong>Grammar:</strong> "Generate 10 sentences for a Class 8 student to identify the tense. Provide an answer key."</li>
+                                    <li><strong>Story/Rhyme Writing:</strong> "Give me a story starter for a creative writing assignment on the theme of 'courage'. The story should begin in a mysterious setting."</li>
+                                    <li><strong>Formal Letter:</strong> "Write a sample formal letter to the Municipal Commissioner about the poor condition of roads, suitable for Class 10."</li>
+                                    <li><strong>Spelling:</strong> "Create a list of 20 commonly misspelled words for a Class 7 spelling bee."</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Maths -->
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-header card-header-custom">Mathematics</div>
+                            <div class="card-body">
+                                <h5 class="card-title">Overcoming Formatting Challenges</h5>
+                                <p>Typing maths questions is hard. AI can generate LaTeX code, which is the standard for mathematical typesetting.</p>
+                                <div class="prompt-box">
+                                    <strong>Prompt for Complex Questions:</strong><br>
+                                    "Create a challenging word problem for Class 10 on quadratic equations. Also, provide the full solution with steps. Format all mathematical equations using LaTeX."
+                                </div>
+                                <p class="mt-3"><strong>For Image-Based Questions:</strong></p>
+                                <div class="prompt-box">
+                                    "Describe a diagram for a geometry problem involving a circle with a tangent and a secant from an external point P. I will use this description to create an image. Then, create two questions based on this diagram."
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Hindi / Sanskrit -->
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-header card-header-custom">Hindi & Sanskrit</div>
+                            <div class="card-body">
+                                <h5 class="card-title">Breaking the Language Barrier</h5>
+                                <p>Typing in Devanagari script can be slow. AI understands Hinglish/Romanized text.</p>
+                                <p class="hindi-text"><strong>हिन्दी (Hindi):</strong></p>
+                                <div class="prompt-box">
+                                    "Translate this sentence into formal Hindi and write it in Devanagari script: 'Kal school me chutti hai.' Also, create 3 similar sentences."
+                                </div>
+                                <p class="sanskrit-text mt-3"><strong>संस्कृत (Sanskrit):</strong></p>
+                                <div class="prompt-box">
+                                    "Generate a simple Sanskrit shloka about 'vidya' (knowledge) for Class 8. Provide its meaning in Hindi. Use Devanagari script."
+                                </div>
+                                <p class="mt-3"><strong>Example Output:</strong></p>
+                                <blockquote class="blockquote sanskrit-text">
+                                    <p>विद्या ददाति विनयं, विनयाद् याति पात्रताम्।<br>पात्रत्वाद्धनमाप्नोति, धनाद्धर्मं ततः सुखम्॥</p>
+                                </blockquote>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Science / Computer -->
+                    <div class="col-md-6">
+                        <div class="card h-100">
+                            <div class="card-header card-header-custom">Science & Computer Science</div>
+                            <div class="card-body">
+                                <h5 class="card-title">Diagrams, Code & Logic</h5>
+                                <p><strong>Science:</strong> Use AI to generate descriptions for complex diagrams (like the human heart or a circuit) which you can then create or find. Use Assertion-Reasoning prompts for conceptual clarity.</p>
+                                <p><strong>Computer Science:</strong> AI is excellent at generating and debugging code.</p>
+                                <div class="prompt-box">
+                                    "Write a Python programming question for Class 12 that requires students to write a function to find all prime numbers in a given range. Provide a sample solution."
+                                </div>
+                                <div class="prompt-box mt-2">
+                                    "Explain the difference between 'Bubble Sort' and 'Insertion Sort' with a simple example. Create a short-answer question based on this."
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 4: ADVANCED AI TECHNIQUES -->
+            <div class="tab-pane fade" id="advanced-ai" role="tabpanel">
+                <h2 class="mb-4">Advanced AI: Rephrasing & Marking Schemes</h2>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <img src="https://images.unsplash.com/photo-1620712943543-2858200f7426?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80" class="img-fluid polished-img" alt="Advanced AI">
+                    </div>
+                    <div class="col-md-6">
+                        <h4>1. Rephrasing Previous Year Questions</h4>
+                        <p>Breathe new life into your question bank by asking the AI to reframe existing questions. This helps in creating new assessments while testing the same core concepts.</p>
+                        <div class="prompt-box">
+                            <strong>Prompt:</strong><br>
+                            "I am providing a question from a previous year's paper. Rephrase it completely to create a new question for my upcoming exam. The new question should test the same concept but use a different scenario or context.<br><br>
+                            <strong>Original Question:</strong> [Paste the original question here]"
+                        </div>
+                    </div>
+                </div>
+                <hr class="my-5">
+                <div class="row g-4 flex-row-reverse">
+                    <div class="col-md-6">
+                        <img src="https://images.unsplash.com/photo-1554224155-1696413565d3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1740&q=80" class="img-fluid polished-img" alt="Marking Scheme">
+                    </div>
+                    <div class="col-md-6">
+                        <h4>2. Generating Marking Schemes</h4>
+                        <p>This is a massive time-saver. After creating your question paper, you can ask the AI to generate a detailed marking scheme.</p>
+                        <div class="prompt-box">
+                            <strong>Prompt:</strong><br>
+                            "Below is a question paper for Class [Class], Subject [Subject]. The total marks are [Total Marks]. Please create a detailed marking scheme. For theory questions, provide key value points. For numericals, provide step-wise marking.
+                            <br><br>
+                            <strong>Question Paper:</strong><br>
+                            [Paste all your questions here]"
+                        </div>
+                        <p class="mt-3"><strong>Pro Tip:</strong> The more structured your input, the better the marking scheme. Number your questions clearly.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 5: AI TOOLS AND NPST -->
+            <div class="tab-pane fade" id="tools" role="tabpanel">
+                 <h2 class="mb-4">Available AI Models & NPST Alignment</h2>
+                <h4>Popular AI Tools for Teachers</h4>
+                <p>These are some of the most powerful and accessible AI models available today:</p>
+                <div class="table-responsive">
+                    <table class="table table-bordered table-striped">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>AI Model/Platform</th>
+                                <th>Provider</th>
+                                <th>Best For</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>ChatGPT (GPT-3.5 & GPT-4)</strong></td>
+                                <td>OpenAI</td>
+                                <td>General purpose, text generation, brainstorming, coding, complex prompts.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Google Gemini (formerly Bard)</strong></td>
+                                <td>Google</td>
+                                <td>Real-time information, integration with Google services, creative text generation.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Microsoft Copilot</strong></td>
+                                <td>Microsoft (uses OpenAI models)</td>
+                                <td>Integration into Windows & Office, creating images (DALL-E 3), web browsing.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Claude</strong></td>
+                                <td>Anthropic</td>
+                                <td>Handling very large documents (you can upload a full PDF book), detailed analysis.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Perplexity AI</strong></td>
+                                <td>Perplexity</td>
+                                <td>Acts like a conversational search engine, provides sources and citations for its answers.</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <hr class="my-4">
+
+                <h4>Alignment with National Professional Standards for Teachers (NPST)</h4>
+                <p>By adopting these AI techniques, you are directly meeting the core tenets of the NPST:</p>
+                <ul class="list-group">
+                    <li class="list-group-item"><strong>Core Values & Ethics:</strong> Using AI responsibly to ensure fairness and reduce bias in assessments.</li>
+                    <li class="list-group-item"><strong>Professional Knowledge & Understanding:</strong> Leveraging technology to deepen subject matter expertise and create better learning materials.</li>
+                    <li class="list-group-item"><strong>Professional Practice & Pedagogy:</strong> Innovating in assessment (CBSE Annexure-III) and personalizing learning content.</li>
+                    <li class="list-group-item"><strong>Professional Development & Growth:</strong> Actively engaging with new technologies to remain a lifelong learner and an effective 21st-century educator.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <h3>Thank You!</h3>
+            <p>Let's embrace the future of education together. Happy teaching!</p>
+            <p class="mt-3">&copy; 2024 | Dhanbad Public School AI Training Initiative</p>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
